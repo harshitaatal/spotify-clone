@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Sample Song 1",
+    "artist": "Test Artist",
+    "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
+    "cover": "https://via.placeholder.com/200x200?text=Cover+1"
+  },
+  {
+    "title": "Sample Song 2",
+    "artist": "Test Artist",
+    "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3",
+    "cover": "https://via.placeholder.com/200x200?text=Cover+2"
+  },
+  {
+    "title": "Sample Song 3",
+    "artist": "Test Artist",
+    "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3",
+    "cover": "https://via.placeholder.com/200x200?text=Cover+3"
+  }
+]
